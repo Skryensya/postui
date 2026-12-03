@@ -121,7 +121,7 @@ Los archivos se crean privados (0600) porque guardan tokens. Borrar `state.json`
 
 ## Código
 
-Go, con Bubble Tea y lipgloss, y el SDK oficial de MCP para Go. Sigue las mismas reglas de experiencia que [gowa](https://github.com/Skryensya/gowa) y [rymus](https://github.com/Skryensya/rymus).
+Go, con Bubble Tea y lipgloss, y el SDK oficial de MCP para Go. Toma varios patrones de experiencia de los que usan [gowa](https://github.com/Skryensya/gowa) y [rymus](https://github.com/Skryensya/rymus).
 
 | Archivo | Qué hace |
 |---|---|
